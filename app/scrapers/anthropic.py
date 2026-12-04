@@ -67,3 +67,4 @@ if __name__ == "__main__":
     articles: List[AnthropicArticle] = scraper.get_articles(hours=100)
     markdown: str = scraper.url_to_markdown(articles[1].url)
     print(markdown)
+
