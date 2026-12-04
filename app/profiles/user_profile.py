@@ -1,18 +1,29 @@
 USER_PROFILE = {
-    "name": "Dave",
-    "title": "AI Engineer & Researcher",
-    "background": "Experienced AI engineer with deep interest in practical AI applications, research breakthroughs, and production-ready systems",
+    "name": "Girish",
+    "title": "Aspiring Data Scientist & Data Engineer",
+    "background": (
+        "Computer Science and Engineering graduate with "
+        "hands-on experience in Data Science, Machine Learning, "
+        "Python, SQL, Data Engineering, and AI projects. "
+        "Interested in building practical AI applications "
+        "and developing industry-ready technical skills."
+    ),
     "interests": [
-        "Large Language Models (LLMs) and their applications",
-        "Retrieval-Augmented Generation (RAG) systems",
-        "AI agent architectures and frameworks",
-        "Multimodal AI and vision-language models",
-        "AI safety and alignment research",
-        "Production AI systems and MLOps",
-        "Real-world AI applications and case studies",
+        "Data Science and Machine Learning",
+        "Deep Learning and Neural Networks",
+        "Generative AI and Large Language Models (LLMs)",
+        "AI Agents and Agentic AI",
+        "Retrieval-Augmented Generation (RAG)",
+        "Python programming and AI development",
+        "SQL and Data Engineering",
+        "ETL pipelines and Data Warehousing",
+        "Apache Spark and Big Data technologies",
+        "MLOps and AI model deployment",
+        "Cloud Computing and AI Infrastructure",
+        "Open-source AI models and free AI tools",
+        "Real-world AI projects and case studies",
         "Technical tutorials and implementation guides",
-        "Research papers with practical implications",
-        "AI infrastructure and scaling challenges"
+        "Emerging AI technologies and research"
     ],
     "preferences": {
         "prefer_practical": True,
@@ -21,6 +32,5 @@ USER_PROFILE = {
         "prefer_production_focus": True,
         "avoid_marketing_hype": True
     },
-    "expertise_level": "Advanced"
+    "expertise_level": "Intermediate"
 }
-
