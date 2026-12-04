@@ -239,5 +239,5 @@ def send_email_to_self(subject: str, body: str):
     send_email(subject, body, recipients=[MY_EMAIL])
 
 
-if __name__ == "__main__":
+if __name__ == "__main__": 
     send_email_to_self("Test from Python", "Hello from my script.")
