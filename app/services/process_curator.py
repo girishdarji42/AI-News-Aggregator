@@ -71,3 +71,4 @@ if __name__ == "__main__":
     print(f"Total digests: {result['total']}")
     print(f"Ranked: {result['ranked']}")
 
+
