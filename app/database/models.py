@@ -55,3 +55,4 @@ class Digest(Base):
     summary = Column(Text, nullable=False)
     created_at = Column(DateTime, default=datetime.utcnow)
 
+
