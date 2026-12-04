@@ -48,3 +48,4 @@ Traditional tutorials show you the "right way" to do things. This video shows yo
 - Build muscle memory through hands-on practice
 
 **The most valuable learning happens when you struggle, reference the code, and push through to the next checkpoint.**
+
